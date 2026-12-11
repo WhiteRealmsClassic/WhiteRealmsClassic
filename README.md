@@ -1,12 +1,18 @@
-<p data-importer="text" align="left">Hello World!!</p>
+# Hello World!, I'm Tobi, a Next.js dev from Berlin
 
-###
+👨🏼‍💻 find me also [here](https://tobimey.dev)<br> 👨🏼‍🚀 working as a full stack web developer since 2022 <br>🎬 content creation at [Tobi Mey](https://www.youtube.com/@tobi-mey)
 
-<div data-importer="socials" align="left">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-</div>
 
-###
+### 💻 Tech Stack:
+
+Lets hold it simple, there is much more but these tools are what I use daily: 
+
+- Lang: Ts
+- Framework: Next.js
+- Styling: TailwindCSS & Shadcn
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
